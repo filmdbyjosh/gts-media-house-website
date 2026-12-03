@@ -19,7 +19,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const pageTitle = "GTS Media House | Video Content Production in Phoenix, AZ";
+const pageTitle = "Video Content Production in Phoenix, AZ | GTS Media House";
 const pageDescription =
   "Phoenix, AZ video production for businesses. Done-for-you content systems: we film with you one hour a week and deliver content for your entire week. Call 520-667-3076.";
 
@@ -73,39 +73,105 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: `{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "GTS Media House",
-  "description": "Phoenix video production studio offering done-for-you content systems for businesses. We film with you one hour a week and deliver content for your entire week.",
-  "telephone": "+1-520-667-3076",
-  "email": "gtsmediahouse@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Phoenix",
-    "addressRegion": "AZ",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    { "@type": "City", "name": "Phoenix" },
-    { "@type": "City", "name": "Scottsdale" },
-    { "@type": "City", "name": "Tempe" },
-    { "@type": "City", "name": "Mesa" },
-    { "@type": "City", "name": "Chandler" },
-    { "@type": "City", "name": "Gilbert" },
-    { "@type": "City", "name": "Glendale" },
-    { "@type": "City", "name": "Peoria" },
-    { "@type": "City", "name": "Surprise" },
-    { "@type": "City", "name": "Goodyear" }
-  ],
-  "priceRange": "$$",
-  "knowsAbout": [
-    "Video production",
-    "Social media video content",
-    "Short-form video",
-    "Content marketing"
-  ]
-}`,
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": ["ProfessionalService", "LocalBusiness"],
+                  "@id": `${site.url}/#business`,
+                  name: "GTS Media House",
+                  url: site.url,
+                  image: `${site.url}/gts-mark.png`,
+                  logo: `${site.url}/gts-mark.png`,
+                  description:
+                    "Phoenix video production studio offering done-for-you content systems for businesses. We film with you one hour a week and deliver content for your entire week.",
+                  telephone: "+1-520-667-3076",
+                  email: "gtsmediahouse@gmail.com",
+                  priceRange: "$$",
+                  address: {
+                    "@type": "PostalAddress",
+                    addressLocality: "Phoenix",
+                    addressRegion: "AZ",
+                    addressCountry: "US",
+                  },
+                  areaServed: [
+                    "Phoenix",
+                    "Scottsdale",
+                    "Tempe",
+                    "Mesa",
+                    "Chandler",
+                    "Gilbert",
+                    "Glendale",
+                    "Peoria",
+                    "Surprise",
+                    "Goodyear",
+                  ].map((name) => ({ "@type": "City", name })),
+                  knowsAbout: [
+                    "Video production",
+                    "Social media video content",
+                    "Short-form video",
+                    "Content marketing",
+                  ],
+                  sameAs: [
+                    site.social.instagram,
+                    site.social.facebook,
+                    site.social.linkedin,
+                  ],
+                  hasOfferCatalog: {
+                    "@type": "OfferCatalog",
+                    name: "Done-for-you content systems",
+                    itemListElement: [
+                      {
+                        "@type": "Offer",
+                        itemOffered: {
+                          "@type": "Service",
+                          name: "Done-for-you video content systems",
+                          serviceType: "Video content production",
+                          areaServed: "Phoenix, Arizona",
+                          description:
+                            "We film with you for one hour a week, and we deliver content to you for your entire week.",
+                        },
+                      },
+                    ],
+                  },
+                },
+                {
+                  "@type": "FAQPage",
+                  "@id": `${site.url}/#faq`,
+                  url: `${site.url}/#faq`,
+                  mainEntity: [
+                    [
+                      "Is there a money-back guarantee?",
+                      "Yes. We offer a 100% money-back guarantee. If you’re not happy with the work, we’ll refund you in full.",
+                    ],
+                    [
+                      "Can I buy now and pay later?",
+                      "Yes. You can get started now and pay over time with our buy now, pay later option.",
+                    ],
+                    [
+                      "How does it work?",
+                      "We film with you for one hour a week, and we deliver content to you for your entire week.",
+                    ],
+                    [
+                      "Do I need experience on camera?",
+                      "No experience on camera is required!",
+                    ],
+                    [
+                      "Where are you based?",
+                      "We’re based in Phoenix, Arizona.",
+                    ],
+                    [
+                      "How does pricing work?",
+                      "We price on a monthly flat rate to keep your content consistent.",
+                    ],
+                  ].map(([name, text]) => ({
+                    "@type": "Question",
+                    name,
+                    acceptedAnswer: { "@type": "Answer", text },
+                  })),
+                },
+              ],
+            }),
           }}
         />
       </head>
