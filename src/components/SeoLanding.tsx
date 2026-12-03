@@ -87,7 +87,7 @@ export default function SeoLanding({ page }: { page: SeoPage }) {
               <ul className="perks">
                 <li>100% money-back guarantee</li>
                 <li>Buy now, pay later</li>
-                <li>{page.city}, AZ</li>
+                <li>{page.areaLabel ?? `${page.city}, AZ`}</li>
               </ul>
             </div>
           </div>

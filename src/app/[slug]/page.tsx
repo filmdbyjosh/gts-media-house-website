@@ -47,7 +47,10 @@ export default async function SeoRoute({ params }: Props) {
         serviceType: page.serviceType,
         description: page.description,
         url,
-        areaServed: { "@type": "City", name: page.city },
+        areaServed: (page.areas ?? [page.city]).map((name) => ({
+          "@type": "City",
+          name,
+        })),
         provider: { "@id": `${site.url}/#business` },
       },
       {

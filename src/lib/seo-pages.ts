@@ -8,6 +8,8 @@ export type SeoPage = {
   sub: string;
   body: string;
   city: string;
+  areaLabel?: string;
+  areas?: string[];
   serviceType: string;
   faqs: SeoFaq[];
 };
@@ -38,14 +40,14 @@ const shared: SeoFaq[] = [
 export const seoPages: SeoPage[] = [
   {
     slug: "video-production-phoenix",
-    title: "Video Production in Phoenix, AZ | GTS Media House",
+    title: "Phoenix Video Marketing for Businesses | GTS Media House",
     description:
-      "Video production in Phoenix, AZ for businesses. One hour of filming a week, then a full week of content. Call 520-667-3076.",
-    h1: "Video production in Phoenix, AZ",
-    sub: "A Phoenix video team that films with you for one hour a week and delivers the videos for the rest of the week.",
-    body: "This is for owners who need production in Phoenix on a schedule, not a one-off shoot. We come to your business, film the material, and turn that hour into the content for the week.",
+      "Done-for-you content systems for Phoenix businesses. Buy now, pay later. Call now for details.",
+    h1: "Phoenix video marketing for businesses",
+    sub: "Done-for-you content systems for Phoenix businesses. Buy now, pay later.",
+    body: "We film with you for one hour a week and deliver the video marketing for your entire week. You can get started now and pay over time.",
     city: "Phoenix",
-    serviceType: "Video production",
+    serviceType: "Video marketing",
     faqs: [
       {
         q: "Do you film in Phoenix?",
@@ -56,54 +58,56 @@ export const seoPages: SeoPage[] = [
   },
   {
     slug: "social-media-video-phoenix",
-    title: "Social Media Video in Phoenix, AZ | GTS Media House",
+    title: "Done-For-You Video Content in Phoenix | GTS Media House",
     description:
-      "Social media video for Phoenix businesses. We film one hour a week and deliver posts for the whole week. Call 520-667-3076.",
-    h1: "Social media video in Phoenix, AZ",
-    sub: "The videos your Phoenix business can post, filmed in one hour and ready for the rest of the week.",
-    body: "Feeds go quiet when every video is its own project. We set a weekly filming hour and use it to cover the social posts you need until the next session.",
+      "Better content, every week, without the hassle. 100% money-back guarantee. Call now for details.",
+    h1: "Done-for-you video content in Phoenix",
+    sub: "Better content, every week, without the hassle.",
+    body: "You show up for one hour. We film with you and deliver the content for the rest of the week. If you’re not happy with the work, we’ll refund you in full.",
     city: "Phoenix",
-    serviceType: "Social media video content",
+    serviceType: "Done-for-you video content",
     faqs: [
       {
-        q: "Where do the videos go?",
-        a: "We deliver the videos for your week. You publish them on the social accounts you already use.",
-      },
-      ...shared,
-    ],
-  },
-  {
-    slug: "short-form-video-phoenix",
-    title: "Short-Form Video Production in Phoenix, AZ | GTS Media House",
-    description:
-      "Short-form video production in Phoenix. Reels and shorts filmed with you one hour a week. Call 520-667-3076.",
-    h1: "Short-form video in Phoenix, AZ",
-    sub: "Reels, shorts, and other short clips, filmed with you in Phoenix and cut for the week ahead.",
-    body: "Short video is how people find a local business. We film several short pieces in one session so you are not booking a new shoot for every post.",
-    city: "Phoenix",
-    serviceType: "Short-form video",
-    faqs: [
-      {
-        q: "Is this a long commercial?",
-        a: "No. This is short video: the clips you can post through the week.",
+        q: "What do I have to do?",
+        a: "Show up for one hour of filming a week. We deliver the content for your entire week.",
       },
       ...shared,
     ],
   },
   {
     slug: "video-production-scottsdale",
-    title: "Video Production in Scottsdale, AZ | GTS Media House",
+    title: "Business Video Content Phoenix, Scottsdale & Tempe | GTS",
     description:
-      "Video production for Scottsdale businesses. Based in Phoenix. One hour of filming a week, a full week of content. Call 520-667-3076.",
-    h1: "Video production in Scottsdale, AZ",
-    sub: "Scottsdale companies get a weekly filming hour and a full week of content. We’re based in Phoenix.",
-    body: "You don’t need a separate studio for Scottsdale. We come to you, film for an hour, and deliver the videos you can use across that week.",
-    city: "Scottsdale",
-    serviceType: "Video production",
+      "Stand out online with consistent video content. No camera experience needed. Call now for details.",
+    h1: "Business video content in Phoenix, Scottsdale, and Tempe",
+    sub: "Stand out online with consistent video content. No camera experience needed.",
+    body: "We film with businesses in Phoenix, Scottsdale, and Tempe. One hour a week covers the content for the entire week.",
+    city: "Phoenix",
+    areaLabel: "Phoenix, Scottsdale & Tempe",
+    areas: ["Phoenix", "Scottsdale", "Tempe"],
+    serviceType: "Business video content",
     faqs: [
       {
-        q: "Do you come to Scottsdale?",
-        a: "Yes. We’re based in Phoenix and we film with Scottsdale businesses.",
+        q: "Do you film in Scottsdale and Tempe?",
+        a: "Yes. We’re based in Phoenix and we film with businesses in Phoenix, Scottsdale, and Tempe.",
+      },
+      ...shared,
+    ],
+  },
+  {
+    slug: "short-form-video-phoenix",
+    title: "Content Creation Agency in Phoenix | GTS Media House",
+    description:
+      "One hour a week. Content for your whole week. 100% money-back guarantee. Call now for details.",
+    h1: "Content creation agency in Phoenix",
+    sub: "One hour a week. Content for your whole week.",
+    body: "GTS Media House films with Phoenix businesses for one hour a week and delivers the content for the entire week. If you’re not happy with the work, we’ll refund you in full.",
+    city: "Phoenix",
+    serviceType: "Content creation",
+    faqs: [
+      {
+        q: "How much time do I need?",
+        a: "One hour a week. We deliver content to you for your entire week.",
       },
       ...shared,
     ],

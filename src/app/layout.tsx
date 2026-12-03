@@ -21,7 +21,7 @@ export const viewport: Viewport = {
 
 const pageTitle = "Video Content Production in Phoenix, AZ | GTS Media House";
 const pageDescription =
-  "Phoenix, AZ video production for businesses. Done-for-you content systems: we film with you one hour a week and deliver content for your entire week. Call 520-667-3076.";
+  "Grow your online presence with consistent video content. 100% money-back guarantee. Call now for details.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -46,8 +46,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "GTS Media House",
     title: pageTitle,
-    description:
-      "Done-for-you content systems for Phoenix businesses. One hour of filming a week, a full week of content.",
+    description: pageDescription,
     url: site.url,
     locale: "en_US",
   },

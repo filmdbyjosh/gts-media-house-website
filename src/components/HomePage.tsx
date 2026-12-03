@@ -221,13 +221,13 @@ export default function HomePage() {
             GTS Media House
           </a>
           <span>
-            <a href="/video-production-phoenix">Video production</a>
+            <a href="/video-production-phoenix">Video marketing</a>
             {" · "}
-            <a href="/social-media-video-phoenix">Social video</a>
+            <a href="/social-media-video-phoenix">Done-for-you</a>
             {" · "}
-            <a href="/short-form-video-phoenix">Short-form</a>
+            <a href="/video-production-scottsdale">Phoenix, Scottsdale & Tempe</a>
             {" · "}
-            <a href="/video-production-scottsdale">Scottsdale</a>
+            <a href="/short-form-video-phoenix">Content agency</a>
           </span>
           <span>
             Phoenix, Arizona ·{" "}
