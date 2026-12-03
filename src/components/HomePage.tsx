@@ -1,0 +1,235 @@
+"use client";
+
+import { useEffect } from "react";
+
+export default function HomePage() {
+  useEffect(() => {
+    document.body.classList.add("gts-home");
+    const year = document.getElementById("yr");
+    if (year) year.textContent = String(new Date().getFullYear());
+    return () => document.body.classList.remove("gts-home");
+  }, []);
+
+  async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    const data = new FormData(form);
+    const button = form.querySelector(
+      'button[type="submit"]'
+    ) as HTMLButtonElement | null;
+    if (button) button.disabled = true;
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: data.get("name"),
+          email: data.get("email"),
+          phone: data.get("phone") || "",
+          message: data.get("message") || "",
+        }),
+      });
+      if (!response.ok) throw new Error("send failed");
+      form.classList.add("sent");
+      form.reset();
+    } catch {
+      if (button) {
+        button.setCustomValidity("Message didn’t send. Call 520-667-3076.");
+        button.reportValidity();
+        button.setCustomValidity("");
+      }
+    } finally {
+      if (button) button.disabled = false;
+    }
+  }
+
+  return (
+    <>
+      <header className="nav">
+        <div className="wrap">
+          <a className="brand" href="#top">
+            <img src="/gts-mark.png" alt="" />
+            GTS Media House
+          </a>
+          <nav className="links" aria-label="Main">
+            <a href="#video">Watch</a>
+            <a href="#contact">Contact</a>
+            <a href="#faq">FAQ</a>
+            <a className="btn btn-red" href="tel:+15206673076">
+              Call now
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="top">
+        <section className="hero">
+          <div className="wrap">
+            <div className="hero-top">
+              <h1>Done-for-you content systems</h1>
+              <p className="sub">
+                Grow your online presence with better, more consistent content.
+              </p>
+              <div className="cta">
+                <a className="btn btn-red" href="tel:+15206673076">
+                  Call now
+                </a>
+              </div>
+              <ul className="perks">
+                <li>100% money-back guarantee</li>
+                <li>Buy now, pay later</li>
+                <li>Phoenix, AZ</li>
+              </ul>
+            </div>
+
+            <div className="finder" id="video">
+              <span className="rec">
+                <i></i>Now playing
+              </span>
+              <span className="c tl"></span>
+              <span className="c tr"></span>
+              <span className="c bl"></span>
+              <span className="c br"></span>
+              <div className="video">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/5bItlYmAlkM?rel=0"
+                  title="GTS Media House: Phoenix video content production"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="contact" id="contact">
+          <div className="wrap grid2">
+            <div>
+              <h2>Let’s get your content running</h2>
+              <p className="lead">Tell us about your business.</p>
+              <ul className="reach">
+                <li>
+                  <span>Email</span>
+                  <a href="mailto:gtsmediahouse@gmail.com">
+                    gtsmediahouse@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <span>Phone</span>
+                  <a href="tel:+15206673076">520-667-3076</a>
+                </li>
+                <li>
+                  <span>Based in</span>
+                  <b>Phoenix, Arizona</b>
+                </li>
+              </ul>
+            </div>
+
+            <form id="contact-form" noValidate onSubmit={onSubmit}>
+              <div className="row">
+                <label>
+                  Your name
+                  <input name="name" autoComplete="name" required />
+                </label>
+                <label>
+                  Email
+                  <input name="email" type="email" autoComplete="email" required />
+                </label>
+              </div>
+              <label>
+                Phone (optional)
+                <input name="phone" type="tel" autoComplete="tel" />
+              </label>
+              <label>
+                Tell us about your business
+                <textarea
+                  name="message"
+                  placeholder="What you do and what you’re looking for…"
+                />
+              </label>
+              <button className="btn btn-red" type="submit">
+                Send message
+              </button>
+              <p className="ok" role="status">
+                Thanks! Your message is in. We’ll get back to you soon.
+              </p>
+              <p className="note">
+                Rather talk now? Call <a href="tel:+15206673076">520-667-3076</a>
+              </p>
+            </form>
+          </div>
+        </section>
+
+        <section className="faq" id="faq">
+          <div className="wrap grid2">
+            <div>
+              <h2>Questions, answered</h2>
+              <a className="btn btn-ghost" href="#contact">
+                Get in touch
+              </a>
+            </div>
+            <div id="faq-list">
+              <details open>
+                <summary>Is there a money-back guarantee?</summary>
+                <p>
+                  Yes. We offer a 100% money-back guarantee. If you’re not happy
+                  with the work, we’ll refund you in full.
+                </p>
+              </details>
+              <details>
+                <summary>Can I buy now and pay later?</summary>
+                <p>
+                  Yes. You can get started now and pay over time with our buy
+                  now, pay later option.
+                </p>
+              </details>
+              <details>
+                <summary>How does it work?</summary>
+                <p>
+                  We film with you for one hour a week, and we deliver content
+                  to you for your entire week.
+                </p>
+              </details>
+              <details>
+                <summary>Do I need experience on camera?</summary>
+                <p>No experience on camera is required!</p>
+              </details>
+              <details>
+                <summary>Where are you based?</summary>
+                <p>We’re based in Phoenix, Arizona.</p>
+              </details>
+              <details>
+                <summary>How does pricing work?</summary>
+                <p>We price on a monthly flat rate to keep your content consistent.</p>
+              </details>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div className="wrap">
+          <a className="brand" href="#top">
+            <img src="/gts-mark.png" alt="" />
+            GTS Media House
+          </a>
+          <span>
+            Phoenix, Arizona ·{" "}
+            <a href="mailto:gtsmediahouse@gmail.com">gtsmediahouse@gmail.com</a>{" "}
+            · <a href="tel:+15206673076">520-667-3076</a>
+          </span>
+          <span>
+            © <span id="yr">2026</span> GTS Media House
+          </span>
+        </div>
+      </footer>
+    </>
+  );
+}

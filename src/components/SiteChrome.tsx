@@ -10,6 +10,8 @@ export default function SiteChrome() {
   const isCheckoutSandbox =
     pathname === "/checkout" || pathname.startsWith("/checkout/");
 
+  if (pathname === "/") return null;
+
   if (site.lockdown && !isCheckoutSandbox) {
     return <LockdownOverlay />;
   }

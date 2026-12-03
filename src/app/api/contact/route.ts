@@ -16,46 +16,41 @@ export async function POST(req: Request) {
   try {
     const { name, email, phone, preferredContact, message } = await req.json();
 
-    if (!name || !email || !phone || !message) {
+    const nameValue = String(name || "").trim();
+    const emailValue = String(email || "").trim();
+    const phoneValue = String(phone || "").trim();
+    const messageValue = String(message || "").trim();
+    const preferred = String(preferredContact || "").trim();
+
+    if (!nameValue || !emailValue) {
       return NextResponse.json(
         { error: "Missing required fields" },
         { status: 400 }
       );
     }
 
-    const preferred = String(preferredContact || "").trim();
-    if (!preferred) {
-      return NextResponse.json(
-        { error: "Preferred contact method required" },
-        { status: 400 }
-      );
-    }
-
     const sender = process.env.RESEND_FROM_EMAIL || site.senderEmail;
     const from = `${site.name} <${sender}>`;
-    const nameNote = escapeHtml(String(name).trim());
-    const emailNote = escapeHtml(String(email).trim());
-    const phoneNote = escapeHtml(String(phone).trim());
+    const nameNote = escapeHtml(nameValue);
+    const emailNote = escapeHtml(emailValue);
+    const phoneNote = escapeHtml(phoneValue);
     const preferredNote = escapeHtml(preferred);
-    const messageNote = escapeHtml(String(message).trim()).replaceAll(
-      "\n",
-      "<br/>"
-    );
+    const messageNote = escapeHtml(messageValue).replaceAll("\n", "<br/>");
 
     const { error } = await resend.emails.send({
       from,
       to: [site.email],
-      subject: `Get in touch | ${site.name}`,
+      subject: `New website message | ${nameValue}`,
       html: `
         <h2>New message</h2>
         <p><strong>Name:</strong> ${nameNote}</p>
         <p><strong>Email:</strong> ${emailNote}</p>
-        <p><strong>Phone:</strong> ${phoneNote}</p>
-        <p><strong>Preferred contact:</strong> ${preferredNote}</p>
+        <p><strong>Phone:</strong> ${phoneNote || "Not given"}</p>
+        ${preferred ? `<p><strong>Preferred contact:</strong> ${preferredNote}</p>` : ""}
         <p><strong>Message:</strong></p>
-        <p>${messageNote}</p>
+        <p>${messageNote || "No message"}</p>
       `,
-      replyTo: email,
+      replyTo: emailValue,
     });
 
     if (error) {
@@ -63,9 +58,13 @@ export async function POST(req: Request) {
       return NextResponse.json({ error }, { status: 500 });
     }
 
+    if (!preferred) {
+      return NextResponse.json({ success: true });
+    }
+
     const { error: clientError } = await resend.emails.send({
       from,
-      to: [email],
+      to: [emailValue],
       replyTo: site.email,
       subject: `Message received | ${site.name}`,
       html: `
