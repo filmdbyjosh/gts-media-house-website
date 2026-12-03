@@ -221,6 +221,15 @@ export default function HomePage() {
             GTS Media House
           </a>
           <span>
+            <a href="/video-production-phoenix">Video production</a>
+            {" · "}
+            <a href="/social-media-video-phoenix">Social video</a>
+            {" · "}
+            <a href="/short-form-video-phoenix">Short-form</a>
+            {" · "}
+            <a href="/video-production-scottsdale">Scottsdale</a>
+          </span>
+          <span>
             Phoenix, Arizona ·{" "}
             <a href="mailto:gtsmediahouse@gmail.com">gtsmediahouse@gmail.com</a>{" "}
             · <a href="tel:+15206673076">520-667-3076</a>
