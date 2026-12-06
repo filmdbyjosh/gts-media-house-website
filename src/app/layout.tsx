@@ -30,9 +30,6 @@ export const metadata: Metadata = {
   },
   description: pageDescription,
   robots: { index: true, follow: true },
-  alternates: {
-    canonical: "https://www.gtsmediahouse.com/",
-  },
   other: {
     "geo.region": "US-AZ",
     "geo.placename": "Phoenix",

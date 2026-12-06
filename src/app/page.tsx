@@ -41,6 +41,7 @@ export default function Page() {
 
   return (
     <>
+      <link rel="canonical" href="https://www.gtsmediahouse.com/" />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
