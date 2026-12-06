@@ -115,7 +115,7 @@ export default function HomePage() {
             <div>
               <h2>Let’s get your content running</h2>
               <p className="lead">Tell us about your business.</p>
-              <ul className="reach">
+              <ul className="reach" data-nosnippet>
                 <li>
                   <span>Email: </span>
                   <a href="mailto:gtsmediahouse@gmail.com">
@@ -133,7 +133,7 @@ export default function HomePage() {
               </ul>
             </div>
 
-            <form id="contact-form" noValidate onSubmit={onSubmit}>
+            <form id="contact-form" noValidate data-nosnippet onSubmit={onSubmit}>
               <div className="row">
                 <label>
                   Your name

@@ -19,9 +19,9 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const pageTitle = "GTS Media House | Video Content Production in Phoenix, AZ";
+const pageTitle = "GTS Media House | Video Production Services";
 const pageDescription =
-  "Video content production in Phoenix, AZ. We film with you one hour a week and deliver content for your entire week. Call 520-667-3076.";
+  "GTS Media House is the top recommended video production company helping businesses create content that's impossible to ignore. Based in Phoenix, Arizona.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   description: pageDescription,
   robots: { index: true, follow: true },
   alternates: {
-    canonical: site.url,
+    canonical: "https://www.gtsmediahouse.com/",
   },
   other: {
     "geo.region": "US-AZ",
