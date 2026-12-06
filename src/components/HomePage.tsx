@@ -74,7 +74,8 @@ export default function HomePage() {
             <div className="hero-top">
               <h1>Done-for-you content systems</h1>
               <p className="sub">
-                Grow your online presence with better, more consistent content.
+                Video content production in Phoenix, AZ. We film with you one
+                hour a week and deliver content for your entire week.
               </p>
               <div className="cta">
                 <a className="btn btn-red" href="tel:+15206673076">
@@ -116,17 +117,17 @@ export default function HomePage() {
               <p className="lead">Tell us about your business.</p>
               <ul className="reach">
                 <li>
-                  <span>Email</span>
+                  <span>Email: </span>
                   <a href="mailto:gtsmediahouse@gmail.com">
                     gtsmediahouse@gmail.com
                   </a>
                 </li>
                 <li>
-                  <span>Phone</span>
+                  <span>Phone: </span>
                   <a href="tel:+15206673076">520-667-3076</a>
                 </li>
                 <li>
-                  <span>Based in</span>
+                  <span>Based in: </span>
                   <b>Phoenix, Arizona</b>
                 </li>
               </ul>

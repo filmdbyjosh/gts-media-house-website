@@ -100,17 +100,17 @@ export default function SeoLanding({ page }: { page: SeoPage }) {
               <p className="lead">Tell us about your business.</p>
               <ul className="reach">
                 <li>
-                  <span>Email</span>
+                  <span>Email: </span>
                   <a href="mailto:gtsmediahouse@gmail.com">
                     gtsmediahouse@gmail.com
                   </a>
                 </li>
                 <li>
-                  <span>Phone</span>
+                  <span>Phone: </span>
                   <a href="tel:+15206673076">520-667-3076</a>
                 </li>
                 <li>
-                  <span>Based in</span>
+                  <span>Based in: </span>
                   <b>Phoenix, Arizona</b>
                 </li>
               </ul>
