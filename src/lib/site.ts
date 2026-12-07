@@ -202,7 +202,7 @@ export const site = {
     "We build custom content production systems for businesses looking to scale their social media presence.",
   url: "https://www.gtsmediahouse.com",
   email: "gtsmediahouse@gmail.com",
-  phone: "520-667-3076",
+  phone: "480-331-3821",
   senderEmail: "info@gtsmediahouse.com",
   logo: "/logo-gts-mh-dark.png",
   logoMark: "/logo-gts-mh-dark.png",

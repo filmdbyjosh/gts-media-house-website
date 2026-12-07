@@ -90,7 +90,7 @@ gtag('config', 'G-6DJX1DBV3P');`,
                   logo: `${site.url}/gts-mark.png`,
                   description:
                     "Video content production in Phoenix, AZ. We film with you one hour a week and deliver content for your entire week.",
-                  telephone: "+1-520-667-3076",
+                  telephone: "+1-480-331-3821",
                   email: "gtsmediahouse@gmail.com",
                   priceRange: "$$",
                   address: {

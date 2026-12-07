@@ -40,7 +40,7 @@ export default function HomePage() {
       form.reset();
     } catch {
       if (button) {
-        button.setCustomValidity("Message didn’t send. Call 520-667-3076.");
+        button.setCustomValidity("Message didn’t send. Call 480-331-3821.");
         button.reportValidity();
         button.setCustomValidity("");
       }
@@ -61,7 +61,7 @@ export default function HomePage() {
             <a href="#video">Watch</a>
             <a href="#contact">Contact</a>
             <a href="#faq">FAQ</a>
-            <a className="btn btn-red" href="tel:+15206673076">
+            <a className="btn btn-red" href="tel:+14803313821">
               Call now
             </a>
           </nav>
@@ -78,7 +78,7 @@ export default function HomePage() {
                 hour a week and deliver content for your entire week.
               </p>
               <div className="cta">
-                <a className="btn btn-red" href="tel:+15206673076">
+                <a className="btn btn-red" href="tel:+14803313821">
                   Call now
                 </a>
               </div>
@@ -124,7 +124,7 @@ export default function HomePage() {
                 </li>
                 <li>
                   <span>Phone: </span>
-                  <a href="tel:+15206673076">520-667-3076</a>
+                  <a href="tel:+14803313821">480-331-3821</a>
                 </li>
                 <li>
                   <span>Based in: </span>
@@ -162,7 +162,7 @@ export default function HomePage() {
                 Thanks! Your message is in. We’ll get back to you soon.
               </p>
               <p className="note">
-                Rather talk now? Call <a href="tel:+15206673076">520-667-3076</a>
+                Rather talk now? Call <a href="tel:+14803313821">480-331-3821</a>
               </p>
             </form>
           </div>
@@ -233,7 +233,7 @@ export default function HomePage() {
           <span>
             Phoenix, Arizona ·{" "}
             <a href="mailto:gtsmediahouse@gmail.com">gtsmediahouse@gmail.com</a>{" "}
-            · <a href="tel:+15206673076">520-667-3076</a>
+            · <a href="tel:+14803313821">480-331-3821</a>
           </span>
           <span>
             © <span id="yr">2026</span> GTS Media House
