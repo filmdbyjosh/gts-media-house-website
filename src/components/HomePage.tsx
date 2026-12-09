@@ -176,11 +176,11 @@ export default function HomePage() {
               </a>
             </div>
             <div id="faq-list">
-              <details open>
-                <summary>Is there a money-back guarantee?</summary>
+              <details>
+                <summary>How does the money-back guarantee work?</summary>
                 <p>
-                  Yes. We offer a 100% money-back guarantee. If you’re not happy
-                  with the work, we’ll refund you in full.
+                  The money-back guarantee is valid for 30 days from your
+                  booking. If you’re not happy, we’ll refund you in full.
                 </p>
               </details>
               <details>

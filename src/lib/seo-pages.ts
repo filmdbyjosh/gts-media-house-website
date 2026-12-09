@@ -16,8 +16,8 @@ export type SeoPage = {
 
 const shared: SeoFaq[] = [
   {
-    q: "Is there a money-back guarantee?",
-    a: "Yes. We offer a 100% money-back guarantee. If you’re not happy with the work, we’ll refund you in full.",
+    q: "How does the money-back guarantee work?",
+    a: "The money-back guarantee is valid for 30 days from your booking. If you’re not happy, we’ll refund you in full.",
   },
   {
     q: "Can I buy now and pay later?",
