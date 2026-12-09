@@ -179,44 +179,40 @@ export default function HomePage() {
               <details>
                 <summary>How does the money-back guarantee work?</summary>
                 <p>
-                  The money-back guarantee is valid for 30 days from your
-                  booking. If you are not satisfied with the result, we refund
-                  you in full.
+                  If you&apos;re not happy within 30 days, you get every dollar
+                  back. No hoops, no fine print.
                 </p>
               </details>
               <details>
-                <summary>Are there payment plan options?</summary>
-                <p>Yes. We do offer payment plans to fit your exact needs.</p>
-              </details>
-              <details>
-                <summary>What will my business receive?</summary>
+                <summary>Are there payment plans?</summary>
                 <p>
-                  Your business receives a consistent presence that keeps your
-                  brand in front of the right customers. The content is designed
-                  so you look like the company people choose.
+                  Yes. We&apos;ll set up a plan that fits your budget so you can
+                  start now.
                 </p>
               </details>
               <details>
-                <summary>Do I need on-camera experience?</summary>
+                <summary>What does my business get?</summary>
                 <p>
-                  No. On-camera experience is not required. We guide the
-                  conversation so you present your business with confidence and
-                  clarity.
+                  Scroll-stopping video that keeps your brand in front of
+                  customers every week, so you look like the obvious choice.
                 </p>
               </details>
               <details>
-                <summary>Where are you based?</summary>
+                <summary>Do I need to be good on camera?</summary>
                 <p>
-                  We are based in Phoenix, Arizona. We work with businesses that
-                  want a stronger presence in the Phoenix market.
+                  Nope. We coach you through every take, so you come off
+                  confident even if you&apos;ve never filmed before.
                 </p>
               </details>
               <details>
-                <summary>How does pricing work?</summary>
+                <summary>Do you work with brands outside of Arizona?</summary>
+                <p>Yes. We work with brands across the United States.</p>
+              </details>
+              <details>
+                <summary>How much does it cost?</summary>
                 <p>
-                  You work with us on one monthly rate. It keeps your brand
-                  visible on a consistent schedule, so the content is handled
-                  for you and your business stays in front of customers.
+                  We have multiple pricing options to help you get the exact
+                  plan that fits you.
                 </p>
               </details>
             </div>

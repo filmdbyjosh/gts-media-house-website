@@ -17,23 +17,27 @@ export type SeoPage = {
 const shared: SeoFaq[] = [
   {
     q: "How does the money-back guarantee work?",
-    a: "The money-back guarantee is valid for 30 days from your booking. If you are not satisfied with the result, we refund you in full.",
+    a: "If you're not happy within 30 days, you get every dollar back. No hoops, no fine print.",
   },
   {
-    q: "Are there payment plan options?",
-    a: "Yes. We do offer payment plans to fit your exact needs.",
+    q: "Are there payment plans?",
+    a: "Yes. We'll set up a plan that fits your budget so you can start now.",
   },
   {
-    q: "What will my business receive?",
-    a: "Your business receives a consistent presence that keeps your brand in front of the right customers. The content is designed so you look like the company people choose.",
+    q: "What does my business get?",
+    a: "Scroll-stopping video that keeps your brand in front of customers every week, so you look like the obvious choice.",
   },
   {
-    q: "Do I need on-camera experience?",
-    a: "No. On-camera experience is not required. We guide the conversation so you present your business with confidence and clarity.",
+    q: "Do I need to be good on camera?",
+    a: "Nope. We coach you through every take, so you come off confident even if you've never filmed before.",
   },
   {
-    q: "How does pricing work?",
-    a: "You work with us on one monthly rate. It keeps your brand visible on a consistent schedule, so the content is handled for you and your business stays in front of customers.",
+    q: "Do you work with brands outside of Arizona?",
+    a: "Yes. We work with brands across the United States.",
+  },
+  {
+    q: "How much does it cost?",
+    a: "We have multiple pricing options to help you get the exact plan that fits you.",
   },
 ];
 
@@ -51,7 +55,7 @@ export const seoPages: SeoPage[] = [
     faqs: [
       {
         q: "Do you work with Phoenix businesses?",
-        a: "Yes. We are based in Phoenix, Arizona, and we work with businesses that want a stronger presence in this market.",
+        a: "Phoenix is home. We help local brands own their market.",
       },
       ...shared,
     ],
@@ -68,8 +72,8 @@ export const seoPages: SeoPage[] = [
     serviceType: "Done-for-you video content",
     faqs: [
       {
-        q: "What is required from my business?",
-        a: "Your business provides the expertise. We handle the content, so your brand stays visible without it becoming another responsibility for you.",
+        q: "What do I need to do?",
+        a: "Show up. We handle the rest.",
       },
       ...shared,
     ],
@@ -89,7 +93,7 @@ export const seoPages: SeoPage[] = [
     faqs: [
       {
         q: "Do you work in Scottsdale and Tempe?",
-        a: "Yes. We are based in Phoenix, and we work with businesses in Phoenix, Scottsdale, and Tempe.",
+        a: "Yes, along with Mesa, Chandler, Gilbert and the rest of the Valley.",
       },
       ...shared,
     ],
@@ -106,8 +110,8 @@ export const seoPages: SeoPage[] = [
     serviceType: "Content creation",
     faqs: [
       {
-        q: "Who is this built for?",
-        a: "This is built for Phoenix businesses that want their brand to be the one customers remember and choose.",
+        q: "Who is this for?",
+        a: "Brands that are done blending in.",
       },
       ...shared,
     ],

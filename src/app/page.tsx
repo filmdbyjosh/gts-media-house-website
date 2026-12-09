@@ -5,27 +5,27 @@ import "./home.css";
 const homeFaqs = [
   [
     "How does the money-back guarantee work?",
-    "The money-back guarantee is valid for 30 days from your booking. If you are not satisfied with the result, we refund you in full.",
+    "If you're not happy within 30 days, you get every dollar back. No hoops, no fine print.",
   ],
   [
-    "Are there payment plan options?",
-    "Yes. We do offer payment plans to fit your exact needs.",
+    "Are there payment plans?",
+    "Yes. We'll set up a plan that fits your budget so you can start now.",
   ],
   [
-    "What will my business receive?",
-    "Your business receives a consistent presence that keeps your brand in front of the right customers. The content is designed so you look like the company people choose.",
+    "What does my business get?",
+    "Scroll-stopping video that keeps your brand in front of customers every week, so you look like the obvious choice.",
   ],
   [
-    "Do I need on-camera experience?",
-    "No. On-camera experience is not required. We guide the conversation so you present your business with confidence and clarity.",
+    "Do I need to be good on camera?",
+    "Nope. We coach you through every take, so you come off confident even if you've never filmed before.",
   ],
   [
-    "Where are you based?",
-    "We are based in Phoenix, Arizona. We work with businesses that want a stronger presence in the Phoenix market.",
+    "Do you work with brands outside of Arizona?",
+    "Yes. We work with brands across the United States.",
   ],
   [
-    "How does pricing work?",
-    "You work with us on one monthly rate. It keeps your brand visible on a consistent schedule, so the content is handled for you and your business stays in front of customers.",
+    "How much does it cost?",
+    "We have multiple pricing options to help you get the exact plan that fits you.",
   ],
 ] as const;
 
