@@ -20,8 +20,8 @@ const shared: SeoFaq[] = [
     a: "The money-back guarantee is valid for 30 days from your booking. If you’re not happy, we’ll refund you in full.",
   },
   {
-    q: "Can I buy now and pay later?",
-    a: "Yes. You can get started now and pay over time with our buy now, pay later option.",
+    q: "Are there payment plan options?",
+    a: "Yes. We do offer payment plans to fit your exact needs.",
   },
   {
     q: "What do I get?",

@@ -184,11 +184,8 @@ export default function HomePage() {
                 </p>
               </details>
               <details>
-                <summary>Can I buy now and pay later?</summary>
-                <p>
-                  Yes. You can get started now and pay over time with our buy
-                  now, pay later option.
-                </p>
+                <summary>Are there payment plan options?</summary>
+                <p>Yes. We do offer payment plans to fit your exact needs.</p>
               </details>
               <details>
                 <summary>What do I get?</summary>
