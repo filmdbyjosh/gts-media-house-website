@@ -24,8 +24,8 @@ const shared: SeoFaq[] = [
     a: "Yes. You can get started now and pay over time with our buy now, pay later option.",
   },
   {
-    q: "How does it work?",
-    a: "We film with you for one hour a week, and we deliver content to you for your entire week.",
+    q: "What do I get?",
+    a: "A brand that stays in front of your customers. Consistent content that makes your business look like the one to call.",
   },
   {
     q: "Do I need experience on camera?",
@@ -33,7 +33,7 @@ const shared: SeoFaq[] = [
   },
   {
     q: "How does pricing work?",
-    a: "We price on a monthly flat rate to keep your content consistent.",
+    a: "One monthly rate, so your brand stays visible without you managing the content.",
   },
 ];
 
@@ -45,13 +45,13 @@ export const seoPages: SeoPage[] = [
       "Done-for-you content systems for Phoenix businesses. Buy now, pay later. Call now for details.",
     h1: "Phoenix video marketing for businesses",
     sub: "Done-for-you content systems for Phoenix businesses. Buy now, pay later.",
-    body: "We film with you for one hour a week and deliver the video marketing for your entire week. You can get started now and pay over time.",
+    body: "Your business should look like the obvious choice before anyone picks up the phone. This is the video presence that gets Phoenix customers to pay attention. Start now and pay over time.",
     city: "Phoenix",
     serviceType: "Video marketing",
     faqs: [
       {
         q: "Do you film in Phoenix?",
-        a: "Yes. We’re based in Phoenix, Arizona, and we film with businesses here.",
+        a: "Yes. We’re based in Phoenix, Arizona, and we work with businesses here.",
       },
       ...shared,
     ],
@@ -63,13 +63,13 @@ export const seoPages: SeoPage[] = [
       "Better content, every week, without the hassle. 100% money-back guarantee. Call now for details.",
     h1: "Done-for-you video content in Phoenix",
     sub: "Better content, every week, without the hassle.",
-    body: "You show up for one hour. We film with you and deliver the content for the rest of the week. If you’re not happy with the work, we’ll refund you in full.",
+    body: "You get a brand that stays visible, without content becoming your job. If you’re not happy, we’ll refund you in full.",
     city: "Phoenix",
     serviceType: "Done-for-you video content",
     faqs: [
       {
         q: "What do I have to do?",
-        a: "Show up for one hour of filming a week. We deliver the content for your entire week.",
+        a: "You don’t run the content. Your brand stays in front of customers, and we handle the system.",
       },
       ...shared,
     ],
@@ -81,7 +81,7 @@ export const seoPages: SeoPage[] = [
       "Stand out online with consistent video content. No camera experience needed. Call now for details.",
     h1: "Business video content in Phoenix, Scottsdale, and Tempe",
     sub: "Stand out online with consistent video content. No camera experience needed.",
-    body: "We film with businesses in Phoenix, Scottsdale, and Tempe. One hour a week covers the content for the entire week.",
+    body: "Businesses in Phoenix, Scottsdale, and Tempe use this to look sharper than the competition. A brand people remember, and content that keeps you in the conversation.",
     city: "Phoenix",
     areaLabel: "Phoenix, Scottsdale & Tempe",
     areas: ["Phoenix", "Scottsdale", "Tempe"],
@@ -89,7 +89,7 @@ export const seoPages: SeoPage[] = [
     faqs: [
       {
         q: "Do you film in Scottsdale and Tempe?",
-        a: "Yes. We’re based in Phoenix and we film with businesses in Phoenix, Scottsdale, and Tempe.",
+        a: "Yes. We’re based in Phoenix and we work with businesses in Phoenix, Scottsdale, and Tempe.",
       },
       ...shared,
     ],
@@ -98,16 +98,16 @@ export const seoPages: SeoPage[] = [
     slug: "short-form-video-phoenix",
     title: "Content Creation Agency in Phoenix | GTS Media House",
     description:
-      "One hour a week. Content for your whole week. 100% money-back guarantee. Call now for details.",
+      "A brand customers can’t scroll past. 100% money-back guarantee. Call now for details.",
     h1: "Content creation agency in Phoenix",
-    sub: "One hour a week. Content for your whole week.",
-    body: "GTS Media House films with Phoenix businesses for one hour a week and delivers the content for the entire week. If you’re not happy with the work, we’ll refund you in full.",
+    sub: "A brand that stays visible. Content your customers can’t scroll past.",
+    body: "Phoenix businesses come here when they want to look like the company people choose. If you’re not happy, we’ll refund you in full.",
     city: "Phoenix",
     serviceType: "Content creation",
     faqs: [
       {
-        q: "How much time do I need?",
-        a: "One hour a week. We deliver content to you for your entire week.",
+        q: "What do I get?",
+        a: "A content system that keeps your brand in front of customers.",
       },
       ...shared,
     ],

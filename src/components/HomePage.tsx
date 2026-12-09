@@ -191,10 +191,10 @@ export default function HomePage() {
                 </p>
               </details>
               <details>
-                <summary>How does it work?</summary>
+                <summary>What do I get?</summary>
                 <p>
-                  We film with you for one hour a week, and we deliver content
-                  to you for your entire week.
+                  A brand that stays in front of your customers. Consistent
+                  content that makes your business look like the one to call.
                 </p>
               </details>
               <details>
@@ -207,7 +207,10 @@ export default function HomePage() {
               </details>
               <details>
                 <summary>How does pricing work?</summary>
-                <p>We price on a monthly flat rate to keep your content consistent.</p>
+                <p>
+                  One monthly rate, so your brand stays visible without you
+                  managing the content.
+                </p>
               </details>
             </div>
           </div>

@@ -12,8 +12,8 @@ const homeFaqs = [
     "Yes. You can get started now and pay over time with our buy now, pay later option.",
   ],
   [
-    "How does it work?",
-    "We film with you for one hour a week, and we deliver content to you for your entire week.",
+    "What do I get?",
+    "A brand that stays in front of your customers. Consistent content that makes your business look like the one to call.",
   ],
   [
     "Do I need experience on camera?",
@@ -22,7 +22,7 @@ const homeFaqs = [
   ["Where are you based?", "We’re based in Phoenix, Arizona."],
   [
     "How does pricing work?",
-    "We price on a monthly flat rate to keep your content consistent.",
+    "One monthly rate, so your brand stays visible without you managing the content.",
   ],
 ] as const;
 

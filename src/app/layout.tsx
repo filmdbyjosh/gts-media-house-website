@@ -133,7 +133,7 @@ gtag('config', 'G-6DJX1DBV3P');`,
                           serviceType: "Video content production",
                           areaServed: "Phoenix, Arizona",
                           description:
-                            "We film with you for one hour a week, and we deliver content to you for your entire week.",
+                            "A brand that stays in front of your customers with content that makes your business look like the one to call.",
                         },
                       },
                     ],
