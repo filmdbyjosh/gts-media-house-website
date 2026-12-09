@@ -50,7 +50,7 @@ export const seoPages: SeoPage[] = [
     serviceType: "Video marketing",
     faqs: [
       {
-        q: "Do you film in Phoenix?",
+        q: "Do you work with Phoenix businesses?",
         a: "Yes. We’re based in Phoenix, Arizona, and we work with businesses here.",
       },
       ...shared,
@@ -88,7 +88,7 @@ export const seoPages: SeoPage[] = [
     serviceType: "Business video content",
     faqs: [
       {
-        q: "Do you film in Scottsdale and Tempe?",
+        q: "Do you work in Scottsdale and Tempe?",
         a: "Yes. We’re based in Phoenix and we work with businesses in Phoenix, Scottsdale, and Tempe.",
       },
       ...shared,
