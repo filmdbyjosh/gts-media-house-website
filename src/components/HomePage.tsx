@@ -74,8 +74,7 @@ export default function HomePage() {
             <div className="hero-top">
               <h1>Done-for-you content systems</h1>
               <p className="sub">
-                Video content production in Phoenix, AZ. We film with you one
-                hour a week and deliver content for your entire week.
+                Grow your online presence with better, more consistent content.
               </p>
               <div className="cta">
                 <a className="btn btn-red" href="tel:+14803313821">
