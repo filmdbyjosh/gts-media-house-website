@@ -180,7 +180,8 @@ export default function HomePage() {
                 <summary>How does the money-back guarantee work?</summary>
                 <p>
                   The money-back guarantee is valid for 30 days from your
-                  booking. If you’re not happy, we’ll refund you in full.
+                  booking. If you are not satisfied with the result, we refund
+                  you in full.
                 </p>
               </details>
               <details>
@@ -188,25 +189,34 @@ export default function HomePage() {
                 <p>Yes. We do offer payment plans to fit your exact needs.</p>
               </details>
               <details>
-                <summary>What do I get?</summary>
+                <summary>What will my business receive?</summary>
                 <p>
-                  A brand that stays in front of your customers. Consistent
-                  content that makes your business look like the one to call.
+                  Your business receives a consistent presence that keeps your
+                  brand in front of the right customers. The content is designed
+                  so you look like the company people choose.
                 </p>
               </details>
               <details>
-                <summary>Do I need experience on camera?</summary>
-                <p>No experience on camera is required!</p>
+                <summary>Do I need on-camera experience?</summary>
+                <p>
+                  No. On-camera experience is not required. We guide the
+                  conversation so you present your business with confidence and
+                  clarity.
+                </p>
               </details>
               <details>
                 <summary>Where are you based?</summary>
-                <p>We’re based in Phoenix, Arizona.</p>
+                <p>
+                  We are based in Phoenix, Arizona. We work with businesses that
+                  want a stronger presence in the Phoenix market.
+                </p>
               </details>
               <details>
                 <summary>How does pricing work?</summary>
                 <p>
-                  One monthly rate, so your brand stays visible without you
-                  managing the content.
+                  You work with us on one monthly rate. It keeps your brand
+                  visible on a consistent schedule, so the content is handled
+                  for you and your business stays in front of customers.
                 </p>
               </details>
             </div>

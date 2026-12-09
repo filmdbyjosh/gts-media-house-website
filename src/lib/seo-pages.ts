@@ -17,23 +17,23 @@ export type SeoPage = {
 const shared: SeoFaq[] = [
   {
     q: "How does the money-back guarantee work?",
-    a: "The money-back guarantee is valid for 30 days from your booking. If you’re not happy, we’ll refund you in full.",
+    a: "The money-back guarantee is valid for 30 days from your booking. If you are not satisfied with the result, we refund you in full.",
   },
   {
     q: "Are there payment plan options?",
     a: "Yes. We do offer payment plans to fit your exact needs.",
   },
   {
-    q: "What do I get?",
-    a: "A brand that stays in front of your customers. Consistent content that makes your business look like the one to call.",
+    q: "What will my business receive?",
+    a: "Your business receives a consistent presence that keeps your brand in front of the right customers. The content is designed so you look like the company people choose.",
   },
   {
-    q: "Do I need experience on camera?",
-    a: "No experience on camera is required!",
+    q: "Do I need on-camera experience?",
+    a: "No. On-camera experience is not required. We guide the conversation so you present your business with confidence and clarity.",
   },
   {
     q: "How does pricing work?",
-    a: "One monthly rate, so your brand stays visible without you managing the content.",
+    a: "You work with us on one monthly rate. It keeps your brand visible on a consistent schedule, so the content is handled for you and your business stays in front of customers.",
   },
 ];
 
@@ -51,7 +51,7 @@ export const seoPages: SeoPage[] = [
     faqs: [
       {
         q: "Do you work with Phoenix businesses?",
-        a: "Yes. We’re based in Phoenix, Arizona, and we work with businesses here.",
+        a: "Yes. We are based in Phoenix, Arizona, and we work with businesses that want a stronger presence in this market.",
       },
       ...shared,
     ],
@@ -68,8 +68,8 @@ export const seoPages: SeoPage[] = [
     serviceType: "Done-for-you video content",
     faqs: [
       {
-        q: "What do I have to do?",
-        a: "You don’t run the content. Your brand stays in front of customers, and we handle the system.",
+        q: "What is required from my business?",
+        a: "Your business provides the expertise. We handle the content, so your brand stays visible without it becoming another responsibility for you.",
       },
       ...shared,
     ],
@@ -89,7 +89,7 @@ export const seoPages: SeoPage[] = [
     faqs: [
       {
         q: "Do you work in Scottsdale and Tempe?",
-        a: "Yes. We’re based in Phoenix and we work with businesses in Phoenix, Scottsdale, and Tempe.",
+        a: "Yes. We are based in Phoenix, and we work with businesses in Phoenix, Scottsdale, and Tempe.",
       },
       ...shared,
     ],
@@ -106,8 +106,8 @@ export const seoPages: SeoPage[] = [
     serviceType: "Content creation",
     faqs: [
       {
-        q: "What do I get?",
-        a: "A content system that keeps your brand in front of customers.",
+        q: "Who is this built for?",
+        a: "This is built for Phoenix businesses that want their brand to be the one customers remember and choose.",
       },
       ...shared,
     ],
