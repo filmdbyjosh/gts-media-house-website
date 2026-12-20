@@ -123,13 +123,13 @@ gtag('config', 'G-6DJX1DBV3P');`,
                   ],
                   hasOfferCatalog: {
                     "@type": "OfferCatalog",
-                    name: "Done-for-you content systems",
+                    name: "Make your brand impossible to ignore",
                     itemListElement: [
                       {
                         "@type": "Offer",
                         itemOffered: {
                           "@type": "Service",
-                          name: "Done-for-you video content systems",
+                          name: "Make your brand impossible to ignore",
                           serviceType: "Video content production",
                           areaServed: "Phoenix, Arizona",
                           description:

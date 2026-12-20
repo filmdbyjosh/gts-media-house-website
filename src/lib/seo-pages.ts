@@ -46,9 +46,9 @@ export const seoPages: SeoPage[] = [
     slug: "video-production-phoenix",
     title: "Phoenix Video Marketing for Businesses | GTS Media House",
     description:
-      "Done-for-you content systems for Phoenix businesses. Buy now, pay later. Call now for details.",
+      "Make your brand impossible to ignore. Buy now, pay later. Call now for details.",
     h1: "Phoenix video marketing for businesses",
-    sub: "Done-for-you content systems for Phoenix businesses. Buy now, pay later.",
+    sub: "Make your brand impossible to ignore. Buy now, pay later.",
     body: "Your business should look like the obvious choice before anyone picks up the phone. This is the video presence that gets Phoenix customers to pay attention. Start now and pay over time.",
     city: "Phoenix",
     serviceType: "Video marketing",

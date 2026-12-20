@@ -72,7 +72,7 @@ export default function HomePage() {
         <section className="hero">
           <div className="wrap">
             <div className="hero-top">
-              <h1>Done-for-you content systems</h1>
+              <h1>Make your brand impossible to ignore</h1>
               <p className="sub">
                 Grow your online presence with better, more consistent content.
               </p>
