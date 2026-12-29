@@ -203,6 +203,8 @@ export const site = {
   url: "https://www.gtsmediahouse.com",
   email: "gtsmediahouse@gmail.com",
   phone: "480-331-3821",
+  bookingUrl:
+    "https://app.squareup.com/appointments/buyer/widget/g1btmw4gnm585i/L58NGJD6R1TFA",
   senderEmail: "info@gtsmediahouse.com",
   logo: "/logo-gts-mh-dark.png",
   logoMark: "/logo-gts-mh-dark.png",

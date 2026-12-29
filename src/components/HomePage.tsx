@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { site } from "@/lib/site";
 
 export default function HomePage() {
   useEffect(() => {
@@ -61,7 +62,15 @@ export default function HomePage() {
             <a href="#video">Watch</a>
             <a href="#contact">Contact</a>
             <a href="#faq">FAQ</a>
-            <a className="btn btn-red" href="tel:+14803313821">
+            <a
+              className="btn btn-red"
+              href={site.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book now
+            </a>
+            <a className="btn btn-ghost" href="tel:+14803313821">
               Call now
             </a>
           </nav>
@@ -77,7 +86,15 @@ export default function HomePage() {
                 Grow your online presence with better, more consistent content.
               </p>
               <div className="cta">
-                <a className="btn btn-red" href="tel:+14803313821">
+                <a
+                  className="btn btn-red"
+                  href={site.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book now
+                </a>
+                <a className="btn btn-ghost" href="tel:+14803313821">
                   Call now
                 </a>
               </div>
@@ -161,7 +178,14 @@ export default function HomePage() {
                 Thanks! Your message is in. We’ll get back to you soon.
               </p>
               <p className="note">
-                Rather talk now? Call <a href="tel:+14803313821">480-331-3821</a>
+                Rather book now?{" "}
+                <a
+                  href={site.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book an appointment
+                </a>. Or call <a href="tel:+14803313821">480-331-3821</a>.
               </p>
             </form>
           </div>
@@ -171,9 +195,19 @@ export default function HomePage() {
           <div className="wrap grid2">
             <div>
               <h2>Questions, answered</h2>
-              <a className="btn btn-ghost" href="#contact">
-                Get in touch
-              </a>
+              <div className="cta faq-cta">
+                <a
+                  className="btn btn-red"
+                  href={site.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book now
+                </a>
+                <a className="btn btn-ghost" href="#contact">
+                  Get in touch
+                </a>
+              </div>
             </div>
             <div id="faq-list">
               <details>

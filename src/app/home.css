@@ -33,7 +33,9 @@ h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.02;margin:0;text-
 .btn-red:hover{background:#3385ff}
 .btn-ghost{border-color:#3a3f43;color:var(--ink);background:transparent}
 .btn-ghost:hover{border-color:var(--ink)}
-.links .btn{min-height:42px;padding:0 18px;color:#fff}
+.links .btn{min-height:42px;padding:0 18px}
+.links .btn-red,.links .btn-red:hover,.links .btn-red:focus-visible{color:#fff}
+.links .btn-ghost,.links .btn-ghost:hover,.links .btn-ghost:focus-visible{color:var(--ink)}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 
 /* hero */
@@ -93,7 +95,8 @@ form.sent .ok{display:block}
 .faq{background:var(--paper);color:var(--paper-ink);padding:clamp(56px,7vw,96px) 0}
 .faq .grid2{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
 .faq .lead{color:var(--paper-muted)}
-.faq .btn-ghost{color:var(--paper-ink);border-color:#c4c7c9;margin-top:24px}
+.faq-cta{margin-top:24px}
+.faq .btn-ghost{color:var(--paper-ink);border-color:#c4c7c9}
 .faq .btn-ghost:hover{border-color:var(--paper-ink)}
 details{border-top:1px solid #d5d7d8}
 details:last-child{border-bottom:1px solid #d5d7d8}
@@ -109,6 +112,8 @@ footer .wrap{display:flex;gap:16px;align-items:center;justify-content:space-betw
 @media(max-width:860px){.grid2,.faq .grid2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
   .links a:not(.btn){display:none}
+  .links{gap:8px}
+  .links .btn{padding:0 14px}
   .row{grid-template-columns:minmax(0,1fr)}
   .cta .btn{flex:1 1 100%}
   summary{font-size:21px}

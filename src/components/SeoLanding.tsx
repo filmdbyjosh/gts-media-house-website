@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import type { SeoPage } from "@/lib/seo-pages";
 import { seoPages } from "@/lib/seo-pages";
+import { site } from "@/lib/site";
 
 export default function SeoLanding({ page }: { page: SeoPage }) {
   useEffect(() => {
@@ -65,7 +66,15 @@ export default function SeoLanding({ page }: { page: SeoPage }) {
             <a href="/#video">Watch</a>
             <a href="#contact">Contact</a>
             <a href="#faq">FAQ</a>
-            <a className="btn btn-red" href="tel:+14803313821">
+            <a
+              className="btn btn-red"
+              href={site.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book now
+            </a>
+            <a className="btn btn-ghost" href="tel:+14803313821">
               Call now
             </a>
           </nav>
@@ -80,7 +89,15 @@ export default function SeoLanding({ page }: { page: SeoPage }) {
               <p className="sub">{page.sub}</p>
               <p className="sub">{page.body}</p>
               <div className="cta">
-                <a className="btn btn-red" href="tel:+14803313821">
+                <a
+                  className="btn btn-red"
+                  href={site.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book now
+                </a>
+                <a className="btn btn-ghost" href="tel:+14803313821">
                   Call now
                 </a>
               </div>
@@ -145,7 +162,14 @@ export default function SeoLanding({ page }: { page: SeoPage }) {
                 Thanks! Your message is in. We’ll get back to you soon.
               </p>
               <p className="note">
-                Rather talk now? Call <a href="tel:+14803313821">480-331-3821</a>
+                Rather book now?{" "}
+                <a
+                  href={site.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book an appointment
+                </a>. Or call <a href="tel:+14803313821">480-331-3821</a>.
               </p>
             </form>
           </div>
@@ -155,9 +179,19 @@ export default function SeoLanding({ page }: { page: SeoPage }) {
           <div className="wrap grid2">
             <div>
               <h2>Questions, answered</h2>
-              <a className="btn btn-ghost" href="#contact">
-                Get in touch
-              </a>
+              <div className="cta faq-cta">
+                <a
+                  className="btn btn-red"
+                  href={site.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book now
+                </a>
+                <a className="btn btn-ghost" href="#contact">
+                  Get in touch
+                </a>
+              </div>
             </div>
             <div>
               {page.faqs.map((faq) => (
